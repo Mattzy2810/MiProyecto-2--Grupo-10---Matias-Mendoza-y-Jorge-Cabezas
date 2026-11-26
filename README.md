@@ -4,6 +4,8 @@
 **Integrantes:** Matías Mendoza y Jorge Cabezas  
 **Año:** 2026  
 **Fecha:** 19 de noviembre de 2026  
+**Actualización (Avance 2):** 26 de noviembre de 2026  
+**Grupo:** 10  
 
 ---
 
@@ -22,6 +24,19 @@ Una vez completados los cálculos, el programa utiliza una instrucción de salto
 - `proyecto04.s`: código ensamblador MIPS correspondiente al avance actual.
 - `evidencias/`: capturas y evidencias del desarrollo.
 - `documentacion/`: reporte del proyecto elaborado con la plantilla proporcionada.
+
+---
+
+## Avance 2 — Análisis de instrucciones y datapath
+
+Se conserva `proyecto04.s` sin modificaciones. El reporte actualizado contiene la clasificación de formatos R, I y J, el análisis de siete instrucciones (dos R, cuatro I y una J), sus campos, registros y efectos, los componentes del datapath, las señales de control y las dependencias RAW, WAR, WAW y RAR.
+
+El seguimiento del código base da `$t1 = 128`, por lo que `beq` no toma el salto y `sw` almacena `404` en `estado`. El valor de `registro = 50` se carga en `$t0`, pero no interviene en la suma que determina el estado.
+
+- [Reporte actualizado — Avance 2](documentacion/reporte_proyecto_MM_JC.pdf)
+- [Código base](proyecto04.s)
+
+El análisis supone el modelo MIPS didáctico sin ranuras de retardo de salto. Las evidencias existentes corresponden al Avance 1; no se presentan como nuevas pruebas de ejecución.
 
 ---
 
